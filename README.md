@@ -1,1 +1,3 @@
-# mentor-mentee-interaction.md
+Mentor–Mentee Interaction
+
+Today, I attended a mentor–mentee interaction session. During the meeting, we discussed my academic progress, communication skills, coding practice, and career goals. My mentor encouraged me to improve my problem-solving skills, practice programming daily, and maintain consistency in learning. I also shared my current progress and future learning plan. The session was motivating and helped me understand the importance of continuous improvement and goal setting.
